@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronic Voting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Electronic Voting System</h1>
+        <p>MIAGE Casa - Annual Delegate Election</p>
+    </header>
+
+    <main class="container">
+        <div id="alert-box" class="alert hidden"></div>
+
+        <section id="candidates-section">
+            <h2>Candidates</h2>
+            <div id="candidates-container" class="grid-container">
+                </div>
+        </section>
+
+        <section id="voting-section" class="card hidden">
+            <h2>Cast Your Vote</h2>
+            <form id="vote-form">
+                <p>You are voting for: <strong id="selected-candidate-name"></strong></p>
+                <input type="hidden" id="selected-candidate-id">
+                
+                <div class="form-group">
+                    <label for="student-id">Enter Student ID:</label>
+                    <input type="text" id="student-id" required placeholder="e.g., ST12345">
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-success">Confirm Vote</button>
+                    <button type="button" class="btn btn-secondary" id="cancel-vote">Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="results-section">
+            <h2>Live Election Results</h2>
+            <div id="results-container" class="card">
+                </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
